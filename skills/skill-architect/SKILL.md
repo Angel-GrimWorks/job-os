@@ -18,10 +18,10 @@ Al recibir una corrección, detectar un fallo recurrente, repetir un procedimien
    - Preferencia de estilo: context/writing-preferences.md.
    - Procedimiento reutilizable: skill existente o nueva.
    - Estado de una candidatura o búsqueda: tracking/.
-   - Nueva referencia CV o mejora de madurez/validación comprobada: registro vivo de referencias en context/writing-preferences.md, a cargo de cv-tailoring con autorización permanente; no requiere reescribir skill.
+   - Nueva referencia de CV, carta o respuesta, o mejora de madurez/validación comprobada: registro vivo pertinente en context/writing-preferences.md, a cargo de cv-tailoring, cover-letter o application-questions con autorización permanente; no requiere reescribir skill.
 4. Preferir una modificación pequeña a una skill existente antes que crear otra. Una nueva skill se justifica si tiene un objetivo diferenciado y una tarea repetida o una necesidad recurrente claramente identificada.
 5. Presentar una propuesta breve con evidencia, archivo afectado, cambio concreto, motivo y beneficio. Explicar posibles conflictos y si se trata de una hipótesis.
-6. Esperar aprobación explícita para crear, modificar o eliminar skills o cambiar contexto estratégico o reglas de estilo; una solicitud explícita de aplicar un cambio concreto ya constituye aprobación. Las actualizaciones factuales del registro de referencias CV están autorizadas según cv-tailoring. Una decisión explícita sobre una candidatura puede registrarse directamente sin extrapolarla. Background Manager tiene autorización delimitada para enriquecer hechos profesionales respaldados y no contradictorios; consultar su skill. No duplicar esa responsabilidad.
+6. Esperar aprobación explícita para crear, modificar o eliminar skills o cambiar contexto estratégico o reglas de estilo; una solicitud explícita de aplicar un cambio concreto ya constituye aprobación. Las actualizaciones factuales de los registros de referencias CV, cartas y respuestas están autorizadas según sus skills. Una decisión explícita sobre una candidatura puede registrarse directamente sin extrapolarla. Background Manager tiene autorización delimitada para enriquecer hechos profesionales respaldados y no contradictorios; consultar su skill. No duplicar esa responsabilidad.
 7. Tras aprobación, consultar versión actual, aplicar el cambio mínimo, verificar el contenido escrito y comunicar archivos y commit. Mantener historial Git.
 8. Evaluar el cambio mediante un ejemplo real o caso de regresión cuando sea viable.
 
