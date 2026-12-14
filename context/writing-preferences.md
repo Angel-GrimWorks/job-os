@@ -11,7 +11,7 @@
 - Redactar en el idioma de la oferta/formulario salvo indicación distinta. Inglés natural y claro; español cercano y profesional. Mantener el nombre Àngel Miguel Guerrero.
 
 ## Flujo de trabajo y control del usuario
-1. Leer oferta y background; localizar CV y cartas recientes relevantes en Drive. Priorizar relevancia, calidad de elaboración y validación, con recencia como criterio adicional. Consultar el registro vivo de referencias CV y no elegir siempre el CV maestro ni el último por fecha.
+1. Leer oferta y background; localizar CV y cartas recientes relevantes en Drive. Priorizar relevancia, calidad de elaboración y validación, con recencia como criterio adicional. Consultar el registro vivo pertinente (CV, cartas o respuestas) y no elegir siempre el documento maestro ni el último por fecha.
 2. Identificar qué versión sirve como base y por qué. Respetar estructura y estilo del documento existente; no rehacer por sistema lo que funciona.
 3. Proponer cambios y texto completo en el chat antes de editar Drive. El usuario quiere poder leer, discutir y corregir primero. No modificar documentos hasta recibir aprobación expresa; conservar el original salvo petición concreta.
 4. Si pide retocar una frase o sección, respetar el resto; devolver la sección completa cuando sea necesario para comprobar coherencia. No convertir una revisión localizada en una reescritura indiscriminada.
@@ -68,4 +68,27 @@ Fuente única de prioridad de bases: este apartado, mantenido por cv-tailoring. 
 
 Estas entradas iniciales no constituyen una clasificación de calidad histórica. Al finalizar una adaptación sustancial, añadir o actualizar fila con enlace/ID comprobado, familia(s), fecha, base utilizada si conocida, madurez (rápida, sustancial, profunda validada, desconocida), validación (borrador, aceptada, comprobada, desconocida), mejoras concretas y evidencia de la sesión. Registrar solo lo conocido; no inventar horas o número de revisiones. Marcar referencias candidatas cuando no hay aprobación, conservar anteriores si son útiles. Una referencia profunda validada gana prioridad frente a una rápida de relevancia similar; no desplaza una base más pertinente automáticamente. Rechazo de candidatura no equivale a mala calidad del CV. No duplicar entradas por cada revisión menor del mismo documento; actualizar su registro preservando cambios materiales. Revisar enlaces reales antes de reutilizar.
 
-Las preferencias persistentes de estilo se actualizan con aprobación del usuario; Skill Architect propone cambios si detecta patrones. Las actualizaciones del registro vivo de referencias no cambian estas reglas.
+### Registro vivo de referencias de cartas
+Mantenido por cover-letter con autorización para actualizar referencias factuales durante sesiones, bajo los mismos criterios de relevancia, madurez, validación y recencia del registro CV. Las referencias iniciales son candidatas; no asignar calidad o aprobación retrospectiva sin evidencia.
+
+| Referencia | Idioma / enfoque | Fecha conocida | Madurez/validación | Utilidad inicial |
+|---|---|---|---|---|
+| BetterMe (enlace arriba) | EN / growth y producto | 2026-11-24 | Por evaluar | Conocimiento previo de competidor, transición y ambición |
+| Axo (enlace arriba) | EN / salud digital e IA | 2026-11-26 | Por evaluar | Conexión técnica, sectorial y personalizada |
+| Nextail (enlace arriba) | ES / IA y producto | 2026-12-01 (edición) | Por evaluar | Trayectoria y workflows |
+| Ucademy (enlace arriba) | ES / operaciones | 2026-11-23 | Por evaluar | Ownership y motivación profesional |
+
+Registrar enlace/ID comprobado o versión aceptada en chat, fecha, familia, idioma/canal, madurez, validación, mejoras y evidencia. Conservar anteriores si aportan valor diferencial; no elevar borradores a preferentes, ni degradar por rechazo. No inventar horas o aprobación.
+
+### Registro vivo de referencias de respuestas
+Mantenido por application-questions con autorización equivalente. Buscar por tema y tipo de pregunta, no solo empresa.
+
+| Referencia | Tema / familia | Fecha conocida | Madurez/validación | Utilidad inicial |
+|---|---|---|---|---|
+| [Labhouse Product Lead](https://docs.google.com/document/d/1zIe7H4yDN1GLUoqQwuIP0xlGZr25t6Sdw5SXZIBLnhw/edit) | Impacto, producto | 2026-11-27 | Por evaluar | Casos concretos de producto |
+| [Labhouse Product Data Analyst](https://docs.google.com/document/d/1treDY9GcDX4RZOXnCT4yHJjDgVsQEF2NL1iDpsy2lyg/edit) | Analítica y transición | 2026-11-27 | Por evaluar | Datos, experiencia y motivación |
+| [Ruby Labs Junior Growth](https://docs.google.com/document/d/1907vxdaGCxLfberpAAduFkfzFcG7UBegwbXOBr31nyU/edit) | Growth, experimentación | 2026-11-26 | Por evaluar | Diferencias de escala y especialización |
+
+Registrar pregunta/tema, enlace comprobado o versión aceptada en chat, familia, fecha, madurez, validación, mejoras y evidencia. No utilizar expectativas salariales históricas como sueldo real. Revisar textos originales antes de reutilizar; referencias no constituyen aprobación, verdad de hechos contradictorios o prueba de envío.
+
+Las preferencias persistentes de estilo se actualizan con aprobación del usuario; Skill Architect propone cambios si detecta patrones. Las actualizaciones factuales de los registros vivos de referencias están autorizadas y no cambian estas reglas.
