@@ -19,5 +19,6 @@ El estado de cada oferta debe mantenerse en tracking/applications.md, no en esta
 - No fusionar cover-letter y application-questions ni integrar por completo background-manager y skill-architect en AGENTS.md; conservar sus funciones diferenciadas.
 - No detener cada tarea por una excepción contextual: distinguir instrucciones puntuales, hechos contradictorios y cambios persistentes.
 - Mantener la metodología salarial completa y los cuatro criterios de selección de referencias; no imponer un objetivo porcentual de recorte.
-- Preferencia salarial vigente en repo: expectativas y extrapolaciones solo por solicitud expresa; existe antecedente inicial distinto. Se conserva la versión actual hasta aclaración, sin modificar silenciosamente la preferencia.
-- Pendiente: confirmar uso futuro de la hoja de candidaturas; aclarar discrepancias profesionales una por una; ejecutar pruebas reales en chats nuevos.
+- Preferencia salarial confirmada expresamente por Àngel el 14/12/2026: los análisis ordinarios investigan solo salarios reales; no incluyen expectativas salariales. Si las pide, aplicar salary-research conservador. La extrapolación no es un dato real y solo procede por petición expresa.
+- Àngel propone trasladar el tracker de GitHub a un Google Sheet nativo para facilitar edición y visualización. Pendiente acordar migración y fuente operativa; conservar registro actual hasta verificar el destino.
+- Pendiente: aclarar discrepancias profesionales una por una y ejecutar pruebas reales en chats nuevos.
