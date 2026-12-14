@@ -1,13 +1,13 @@
 ---
 name: job-search
-description: Descubre y verifica oportunidades profesionales nuevas para Àngel, cubriendo puestos junior, producto, estrategia, operaciones, growth, analytics y cofundador según la estrategia vigente; evita duplicados y registra cobertura.
+description: '«Busca nuevas oportunidades», «encuentra ofertas»: descubrir vacantes, verificar elegibilidad, deduplicar y registrar cobertura.'
 ---
 
 # Objetivo
 Encontrar oportunidades accionables y de encaje real, no maximizar el número bruto de enlaces. Priorizar la entrada remunerada al mercado y mantener caminos alternativos hacia producto. Esta skill implementa context/job-search-strategy.md; no modifica los objetivos por sí misma.
 
 ## Activación y entradas
-Al pedir una búsqueda, una tanda nueva, ampliación de familias o revisión de ofertas pendientes. Leer AGENTS.md, context/professional-background.md completo, context/job-search-strategy.md, tracking/applications.md y tracking/search-log.md. Consultar background-manager; usar salary-research cuando exista. Si falta acceso, indicar qué no pudo verificarse. En una búsqueda general cubrir todas las familias prioritarias, más vías secundarias y cofounder; si el usuario limita el alcance, respetarlo.
+Al pedir una búsqueda, una tanda nueva, ampliación de familias o revisión de ofertas pendientes. Leer AGENTS.md, context/professional-background.md completo, context/job-search-strategy.md, tracking/applications.md y tracking/search-log.md. Consultar background-manager; aplicar salary-research. Si falta acceso, indicar qué no pudo verificarse. En una búsqueda general cubrir todas las familias prioritarias, más vías secundarias y cofounder; si el usuario limita el alcance, respetarlo.
 
 ## 1. Planificar cobertura
 - Elegir ventana y ubicación según estrategia. Primera búsqueda estructurada: 30 días, ampliable a 60 para fuentes/familias con poca cobertura. Después usar cortes por fuente y familia del log, con solapamiento orientativo de 7 días para indexación tardía; deduplicar. No usar la última fecha global como frontera si una familia quedó sin buscar.
@@ -16,26 +16,26 @@ Al pedir una búsqueda, una tanda nueva, ampliación de familias o revisión de 
 - Plan flexible: aproximadamente mitad candidaturas accesibles, resto realistas y ambiciosas según estrategia; no inventar resultados para cumplir cuotas.
 
 ## 2. Fuentes y descubrimiento
-Inventario inicial (14/12/2026). Los enlaces marcados comprobados se localizaron durante investigación documental; eso no demuestra rendimiento ni disponibilidad de cada vacante. Candidatos por probar se validan en cada sesión. No asumir acceso a cuentas privadas, no eludir login o restricciones. Los agregadores sirven para descubrimiento, no para verificar vigencia o sueldo.
+Inventario inicial (14/12/2026). Las URLs son referencias candidatas del inventario histórico, sin verificación de acceso o rendimiento documentada para todas ellas; comprobar antes de usar. Candidatos por probar se validan en cada sesión. No asumir acceso a cuentas privadas, no eludir login o restricciones. Los agregadores sirven para descubrimiento, no para verificar vigencia o sueldo.
 
 | Canal | Fuente | Uso | Estado inicial |
 |---|---|---|---|
 | Generalista | LinkedIn Jobs, Indeed España, InfoJobs | Junior, analytics, corporate, operaciones, producto | Candidatos por probar en sesión; LinkedIn privado no conectado |
-| Startups locales | https://www.barcinno.com/jobs/ | Barcelona, startups y scaleups; incluye agregación | Localizado |
-| Startups locales | https://wellfound.com/browse/tech-job-locations/barcelona | Founding roles, producto, growth, startup | Localizado |
-| Startups locales | https://app.ceeve.ai/jobs/startup-jobs-barcelona | Descubrir empresas y comparar con páginas originales | Localizado |
-| Startups Europa | https://www.ycombinator.com/jobs/location/europe | Startups YC, producto y generalistas; comprobar España | Localizado |
-| Startups Europa | https://www.sesamers.com/jobs/ | Growth, operaciones, producto | Localizado |
+| Startups locales | https://www.barcinno.com/jobs/ | Barcelona, startups y scaleups; incluye agregación | Candidato por verificar |
+| Startups locales | https://wellfound.com/browse/tech-job-locations/barcelona | Founding roles, producto, growth, startup | Candidato por verificar |
+| Startups locales | https://app.ceeve.ai/jobs/startup-jobs-barcelona | Descubrir empresas y comparar con páginas originales | Candidato por verificar |
+| Startups Europa | https://www.ycombinator.com/jobs/location/europe | Startups YC, producto y generalistas; comprobar España | Candidato por verificar |
+| Startups Europa | https://www.sesamers.com/jobs/ | Growth, operaciones, producto | Candidato por verificar |
 | Startups Europa | Welcome to the Jungle (welcometothejungle.com), EU-Startups Jobs, JobFluent | Producto, junior, business ops, startups | WTTJ localizado por anuncio Papaya; resto por probar |
-| Producto | https://workinproduct.eu/jobs/remote | Producto, analytics, product marketing; revisar sesgo senior | Localizado |
-| Remoto | https://workremotely.eu/remote-jobs/spain/product | Descubrimiento con filtro España | Localizado |
-| Remoto | https://role-sense.com/jobs/product-management/es | Descubrimiento por país y función | Localizado |
-| Remoto | https://remotelyscaled.com/jobs/region/europe/product/ | Producto europeo; ruido senior/técnico | Localizado |
-| VC portfolios | https://tractionjobs.com/ ; https://jobalfred.com/jobs/vc-backed-europe/ | Descubrir participadas y sus puestos | Localizados; no usar estimaciones |
-| Financiación | https://signedandwired.com/jobs/europe | Señales de contratación en startups financiadas | Localizado; verificar financiación y oferta originales |
+| Producto | https://workinproduct.eu/jobs/remote | Producto, analytics, product marketing; revisar sesgo senior | Candidato por verificar |
+| Remoto | https://workremotely.eu/remote-jobs/spain/product | Descubrimiento con filtro España | Candidato por verificar |
+| Remoto | https://role-sense.com/jobs/product-management/es | Descubrimiento por país y función | Candidato por verificar |
+| Remoto | https://remotelyscaled.com/jobs/region/europe/product/ | Producto europeo; ruido senior/técnico | Candidato por verificar |
+| VC portfolios | https://tractionjobs.com/ ; https://jobalfred.com/jobs/vc-backed-europe/ | Descubrir participadas y sus puestos | Candidatos por verificar; no usar estimaciones |
+| Financiación | https://signedandwired.com/jobs/europe | Señales de contratación en startups financiadas | Candidato por verificar; verificar financiación y oferta originales |
 | Ecosistema local | Tech Barcelona, Barcelona Activa, ACCIÓ, SeedRocket, Itnig, Norrsken Barcelona | Directorios, eventos, portfolio, empresas y convocatorias; no asumir que poseen bolsa activa | Candidatos por probar |
 | Fondos / estudios | K Fund, Nauta, Samaipata, JME, Kibo, Encomenda, Antai, Nuclio | Portfolio y career pages de participadas; founding roles | Candidatos por probar |
-| Cofounder matching | https://www.ycombinator.com/cofounder-matching | Encontrar socios; requiere perfil/cuenta para oportunidades privadas | Plataforma localizada; no acceso privado |
+| Cofounder matching | https://www.ycombinator.com/cofounder-matching | Encontrar socios; requiere perfil/cuenta para oportunidades privadas | Plataforma candidata por verificar; no acceso privado |
 | Cofounder / venture building | Antler, Entrepreneur First, EWOR, venture studios, comunidades locales | Socio fundador, EIR, programas; revisar requisitos, dedicación y financiación | Candidatos por probar |
 
 ### Búsqueda directa (fuente preferida de verificación)
@@ -54,22 +54,13 @@ Inventario inicial (14/12/2026). Los enlaces marcados comprobados se localizaron
 Normalizar empresa, título, ubicación, ID oficial y URL canónica (quitar tracking, conservar parámetros necesarios). Comparar applications.md antes de análisis profundo. Mismo proceso en LinkedIn y web corporativa es una oferta. Una vacante nueva distinta en empresa previa puede interesar. Excluir ya enviada, rechazada, descartada o pendiente conocida del listado de nuevas; no reintroducir como nuevo por republicación. Si hay cambio material o el usuario solicita revisar pendientes, mostrar en sección separada. No asumir envío por CV.
 
 ## 4. Verificar anuncio y elegibilidad
-Por cada candidato abrir anuncio original y leer descripción completa. Registrar URL, empresa, título, localización, fecha publicada si consta, fecha de consulta, tipo de contratación y seniority real. Confirmar que figura en board vigente y existe enlace/formulario de solicitud accesible; no enviar, no crear cuenta. Distinguir:
-- Verificada: anuncio oficial accesible y vía de solicitud comprobada; fecha y elegibilidad claras o indicadas como desconocidas según evidencia.
-- No verificada: bloqueo, login, texto incompleto, fecha/ubicación crítica desconocida o formulario no comprobable; separar de recomendaciones principales.
-- Cerrada: retirada, anuncio marcado cerrado o formulario deshabilitado. No confundir cierre de anuncio con rechazo personal.
-No afirmar que una oferta está activa por aparecer en Google o portal agregado. Para remoto, confirmar permiso de residencia laboral en España con anuncio o política oficial aplicable; EMEA/Europe por sí solos no bastan. Fecha first seen o republicación no equivale a publicación original; si desconocida no inventarla.
+Aplicar criterios comunes de context/job-search-strategy.md (filtros de calidad y acceso). Abrir oferta original, comprobar board vigente y formulario sin enviar ni crear cuenta; registrar ID, fecha, ubicación, modalidad, contratación, seniority y estado. Separar no verificadas y cerradas; comprobar explícitamente remoto desde España. No confundir fecha first seen/republicación con publicación.
 
 ## 5. Evaluar encaje real
-Leer todos los must-have y nice-to-have, incluidos educación, años específicos, herramientas, certificaciones, sector, idioma, residencia/contrato. Comparar con background y discrepancias. Separar:
-- Funcional: evidencia concreta de funciones similares.
-- Curricular: requisitos formales satisfechos, equivalentes admitidos, desconocidos o no cumplidos.
-- Potencial: brechas aprendibles; nunca convertirlo en cumplimiento actual.
-Clasificar conservadora (requisitos accesibles y evidencia fuerte), realista (experiencia transferible admisible y brechas no obligatorias), ambiciosa (requisitos compatibles pero mayor exigencia/competencia). Son categorías cualitativas, no probabilidades. Si requisito obligatorio no cumplido, descartar de lista principal; no salvar con palabras clave o solo por ser junior. Si requisito ambiguo decisivo, separar como pendiente. No exigir trayectoria lineal donde el anuncio acepta otras. Priorizar perfiles que valoran emprendimiento, ejecución, generalistas y casos prácticos.
-Cofounder: verificar rol, socio/equipo, fase, responsabilidades, dedicación, ubicación, condiciones económicas, equity y contacto si constan. Separar oportunidades sin remuneración confirmada/solo equity de empleo remunerado; no asumir sueldo por financiación, no contactar ni comprometer nada.
+Aplicar tres dimensiones y categorías cualitativas de context/job-search-strategy.md; revisar todos los requisitos y contrastar background. Excluir de lista principal incumplimientos obligatorios, separar ambigüedades decisivas. Para cofounder, aplicar sección específica de estrategia (fase, equipo, dedicación, remuneración/equity y contacto); no comprometer nada.
 
 ## 6. Salario
-Aplicar salary-research cuando esté creada; mientras tanto, buscar banda publicada original o salarios reportados de empresa/puesto/ubicación (Glassdoor prioritario). No utilizar estimaciones de agregadores ni confundir expectativas de candidaturas previas con sueldo. Indicar fuente, moneda, periodo y alcance; si no hay evidencia, 'No encontrado'. No excluir por ausencia de datos.
+Leer y aplicar salary-research vigente; adaptar profundidad al volumen. No excluir por ausencia de datos.
 
 ## 7. Entrega al usuario
 Ordenar por utilidad real y objetivo, no solo cercanía al título PM. Para cada recomendación: empresa, puesto, enlace oficial, ubicación/modalidad, fecha si conocida, categoría de encaje, razón concreta (funcional y curricular), brecha relevante, salario y fuente o no encontrado. Incluir variedad junior/associate y otras vías si hay evidencia. Separar cofounder exploratorio y pendientes de verificación; no rellenar cupos. Resumir alcance, fuentes no accesibles, familias sin resultado y límites. No repetir ofertas previas salvo revisión solicitada.
