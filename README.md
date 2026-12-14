@@ -6,7 +6,7 @@ Sistema privado de búsqueda de empleo de Àngel Miguel. GitHub conserva el cont
 Lee AGENTS.md antes de trabajar. Consulta el contexto y la skill pertinente para cada tarea. Los archivos no activan skills automáticamente en ChatGPT.
 
 ## Arquitectura
-- context/professional-profile.md: experiencia y competencias verificadas.
+- context/professional-background.md: inventario vivo y transversal de experiencia, competencias, logros, fuentes y discrepancias.
 - context/job-search-strategy.md: objetivos, filtros y prioridades.
 - context/writing-preferences.md: estilo y preferencias de redacción.
 - skills/: procedimientos reutilizables.
@@ -14,10 +14,13 @@ Lee AGENTS.md antes de trabajar. Consulta el contexto y la skill pertinente para
 - tracking/search-log.md: fechas y cobertura de búsquedas.
 
 ## Skills previstas
-skill-architect, job-search, salary-research, cv-tailoring, cover-letter, application-questions. El análisis de encaje forma parte de búsqueda y adaptación de CV.
+skill-architect, background-manager, job-search, salary-research, cv-tailoring, cover-letter, application-questions. El análisis de encaje forma parte de búsqueda y adaptación de CV.
 
-## Estado inicial
-Primera fase: README, AGENTS y skill-architect. Los demás archivos se incorporarán después de validar su contenido. No confundir archivos previstos con archivos existentes.
+## Estado actual (2026-12-14)
+Disponibles: README, AGENTS, professional-background, skill-architect y background-manager. Estrategia, preferencias, tracker, log y skills restantes aún pendientes. No confundir archivos previstos con existentes.
+
+## Aprendizaje continuo
+Background Manager enriquece hechos profesionales respaldados durante las sesiones; Skill Architect propone mejoras de procesos sujetas a aprobación. Consultar CV y cartas de Drive priorizando recencia y relevancia. Mantener el background en un documento único mientras su volumen lo permita.
 
 ## Organización del trabajo
 Un chat dedicado a búsqueda; chats separados para candidaturas. No duplicar CV en GitHub. Mantener el repositorio privado y evitar credenciales o datos personales innecesarios.
