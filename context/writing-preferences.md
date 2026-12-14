@@ -40,7 +40,7 @@
 - Responder exactamente a lo preguntado, respetando límites de caracteres, idioma y formato.
 - Para ejemplos de impacto: contexto/problema, contribución personal, acciones, resultado y aprendizaje; usar cifras respaldadas y no inventar causalidad.
 - Para herramientas, experiencia, formación y seniority: distinguir uso profesional, familiaridad, formación incompleta y conocimientos pendientes. No maquillar requisitos obligatorios.
-- Para expectativas salariales: aplicar estrategia y evidencia del puesto; no reutilizar automáticamente una cifra de otra candidatura. Si el usuario fija una cifra, respetarla.
+- Para expectativas salariales: aplicar salary-research y estrategia; recomendar por defecto una expectativa conservadora alineada con salarios reales internos y el nivel del puesto, sin reutilizar automáticamente una cifra de otra candidatura. Si el usuario fija una cifra, respetarla.
 - Para motivación: conectar experiencia específica y ambición con la oportunidad, sin repetir literalmente el summary o la carta.
 - Para presentaciones de un minuto: tono oral, casual y fluido; mantener una escaleta y ajustar al tiempo, sin sonar a CV leído.
 
