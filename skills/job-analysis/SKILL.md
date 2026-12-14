@@ -1,10 +1,10 @@
 ---
 name: job-analysis
-description: Analiza una oferta concreta a partir de su enlace o descripción, explica el puesto en lenguaje sencillo, identifica requisitos restrictivos, evalúa el encaje de Àngel e investiga salarios reales y expectativas conservadoras mediante salary-research.
+description: Analiza una oferta concreta a partir de su enlace o descripción, explica el puesto en lenguaje sencillo, identifica requisitos restrictivos, evalúa el encaje de Àngel e investiga salarios reales mediante salary-research.
 ---
 
 # Objetivo
-Dar al usuario una visión clara, concisa y fundamentada de una oferta concreta para que pueda decidir si merece la pena solicitarla y qué remuneración pedir. Es una tarea de evaluación individual, distinta de descubrir nuevas ofertas (job-search) o preparar materiales (cv-tailoring, cover-letter y application-questions).
+Dar al usuario una visión clara, concisa y fundamentada de una oferta concreta para que pueda decidir si merece la pena solicitarla y qué remuneración está documentada. Es una tarea de evaluación individual, distinta de descubrir nuevas ofertas (job-search) o preparar materiales (cv-tailoring, cover-letter y application-questions).
 
 ## Activación
 Activar cuando el usuario diga «analiza esta oferta», «analiza este puesto», «¿de qué va este trabajo?», «¿encajo?», «¿tengo posibilidades?» o pida valorar una vacante concreta identificable por enlace, empresa/cargo o descripción. Un enlace de empleo acompañado de una petición equivalente basta; no pedir que vuelva a facilitar información disponible. Si solicita solo una comprobación puntual (por ejemplo un requisito o salario), responder a ese alcance sin imponer todo el informe. Si pide directamente adaptar CV, ejecutar cv-tailoring y reutilizar el análisis relevante, sin añadir un informe extenso no solicitado.
@@ -30,22 +30,20 @@ Distinguir requisito de selección de habilidad necesaria para desempeñar el tr
 Valorar por separado encaje funcional (qué tareas ha realizado), curricular (qué requisitos cumple) y potencial (qué brechas puede desarrollar). Dar un juicio cualitativo: candidatura recomendable/accesible, realista con reservas, ambiciosa, poco recomendable o no elegible por requisito explícito. Señalar la razón principal, qué aspectos de su experiencia aportan valor y el mayor riesgo de selección. No inventar probabilidades de contratación ni elogiar por sistema. Considerar su prioridad de empleo remunerado y las vías alternativas hacia producto; no exigir título PM ni rechazar automáticamente roles junior. Si el usuario pregunta si podría hacer el trabajo, distinguir capacidad de desempeñarlo de probabilidad de superar filtros de contratación.
 
 ## 5. Investigación salarial obligatoria en análisis completo
-Activar salary-research en la misma respuesta. La petición genérica de analizar una oferta bajo esta skill incluye investigar salarios y sugerir una expectativa conservadora, salvo que el usuario excluya esta parte.
-- Buscar banda publicada de la vacante y salarios efectivamente reportados del puesto, priorizando Glassdoor para reportes. Investigar activamente otros cargos de la empresa, también inferiores y superiores, especialmente en Barcelona/España, incluso si hay banda exacta.
-- Si faltan datos locales, buscar reportes/bandas reales de otros países y comparables. Extrapolar solo con metodología fundamentada de salary-research, fuentes y supuestos claros; nunca confundir extrapolación con salario publicado. Excluir estimaciones algorítmicas y expectativas de terceros.
-- Presentar los datos útiles encontrados, no únicamente un rango final: cargo, ubicación, remuneración, moneda/periodo, muestra y fecha si constan, fuente y clase de evidencia. En caso de muchos datos, mostrar tabla compacta de los relevantes y añadir los restantes si aportan contexto o el usuario solicita exhaustividad.
-- Separar explícitamente salario anunciado, reportes exactos, referencias internas, extranjeras, extrapolación y expectativa recomendada. No fabricar un rango de puesto a partir de salarios de otros cargos. No atribuir datos de una agencia a un cliente desconocido.
-- Recomendar cifra o banda conservadora, coherente con la jerarquía salarial interna, seniority, encaje real y prioridad de entrar en el proceso. No inflar por título CEO ni por salarios de mercados más caros. Si la evidencia no permite una recomendación fundamentada, decirlo y distinguir cualquier preferencia negociadora del usuario; no inventar una estimación. Respetar cifra explícita del usuario. Aclarar contrato asalariado/contractor, bruto, moneda y periodo cuando corresponda.
+Activar salary-research en la misma respuesta. Investigar salarios sin proponer expectativas, cifras de negociación ni rangos propios salvo petición expresa del usuario.
+- Seguir el orden de evidencia y criterios de recencia de salary-research: vacante exacta, mismo puesto y país, otros puestos de la empresa en ese país, otras ofertas recientes de la empresa en ese país, mismo puesto en otros países y demás referencias internacionales útiles.
+- Priorizar Glassdoor y abrir fichas de puestos y reportes individuales disponibles; verificar país, ciudad si consta, fecha, muestra, importe y origen. Excluir estimaciones y cifras no verificables. No reutilizar afirmaciones anteriores del asistente como evidencia.
+- Separar salario publicado, reportes del puesto y referencias internas o internacionales. No presentar salarios de otros puestos como banda del puesto analizado. Indicar claramente ausencia de datos locales. No extrapolar por defecto.
 
 ## 6. Formato de entrega
-Por defecto respuesta en español, comprensible y relativamente concisa, con estos apartados flexibles:
-1. **Empresa y puesto:** título, ubicación/modalidad, estado, breve contexto y finalidad del rol.
-2. **Qué harías:** responsabilidades principales explicadas de forma sencilla.
-3. **Requisitos y posibles descartes:** destacar los restrictivos, indicar obligatorios frente a deseables y cómo encajan con el perfil. Una tabla pequeña si mejora claridad.
-4. **Salarios encontrados:** evidencia y enlaces/citas, preferentemente en tabla si hay varios datos. Indicar lo que no se ha encontrado.
-5. **Expectativa salarial:** recomendación conservadora separada, con fundamento y limitaciones.
-6. **Valoración:** conclusión directa sobre si merece la pena solicitarlo, principal ventaja y principal barrera.
-Usar lenguaje cotidiano, evitar tecnicismos sin explicar, listas enormes y repetir el anuncio. Mantener el análisis breve aunque la investigación sea profunda; ampliar solo si hay información salarial relevante o se solicita más detalle. Citar fuentes verificables junto a afirmaciones, y diferenciar hechos de juicio profesional. No generar CV, carta o respuestas sin petición.
+Por defecto respuesta en español, breve y fácil de escanear:
+- **Título:** empresa — puesto.
+- **Ficha resumen:** tabla compacta, normalmente siete filas: ubicación/modalidad, seniority, experiencia requerida, salario publicado, salario reportado del puesto en España (o país objetivo), encaje general y prioridad. Indicar «No encontrado» o «No verificable» según corresponda. Incluir estado si está cerrada o no verificada y cualquier condición decisiva, sin convertir la ficha en una lista exhaustiva. Añadir enlace a la oferta original.
+- **1. Empresa:** breve explicación de actividad, modelo de negocio y contexto relevante.
+- **2. Puesto:** responsabilidades principales en lenguaje sencillo.
+- **3. Salario:** evidencia en el orden de salary-research, tabla compacta cuando proceda con puesto, país/ciudad, importe, fecha, reportes y fuente. No incluir expectativas salvo petición expresa.
+- **4. Encaje con tu perfil:** tabla breve de requisitos relevantes, tipo (obligatorio, valorable o ambiguo) y cumplimiento; fortalezas, carencias, requisitos excluyentes y recomendación final justificada brevemente.
+No usar puntuaciones numéricas arbitrarias, conclusiones repetitivas ni relleno. Profundizar solo si la complejidad lo justifica o el usuario lo pide. Citar fuentes verificables junto a afirmaciones y diferenciar hechos de juicio profesional. No generar CV, carta o respuestas sin petición.
 
 ## 7. Persistencia y aprendizaje
 Consultar tracker para identificar candidatura previa y no duplicarla. Registrar oferta analizada, URL oficial, fecha de consulta, vigencia, barreras verificadas y evidencia salarial con enlaces cuando sea útil para seguimiento; respetar estado previo. No marcar como interesada, enviada, rechazada o descartada por el usuario sin decisión explícita. Una recomendación de no aplicar no equivale a descarte del usuario. No avanzar cortes de búsquedas generales por analizar una sola vacante. Aplicar persistencia de salary-research sin duplicar registros. Background Manager recoge hechos nuevos respaldados; Skill Architect propone mejoras si hay feedback reutilizable. Verificar escrituras y comunicar fallos; no modificar originales de Drive ni enviar candidaturas.
@@ -56,5 +54,5 @@ Consultar tracker para identificar candidatura previa y no duplicarla. Registrar
 - Puesto de producto físico: explicar funciones reales y diferencia frente a software.
 - Oferta cerrada o enlace inaccesible: indicar limitación, analizar lo que se pueda y no afirmar candidatura activa.
 - Glassdoor solo ofrece estimaciones: excluir; buscar reportes internos y originales alternativos. Si no hay evidencia, decirlo.
-- Hay datos extranjeros y locales comparables: mostrar método si se extrapola; no llamar a resultado sueldo confirmado.
-- El usuario solo pasa una oferta para analizarla: entregar explicación y salario en la misma respuesta, sin pedir confirmación para investigar ni convertir la tarea en búsqueda general o preparación de CV.
+- Hay datos extranjeros: mostrar país y evidencia original por separado; extrapolar únicamente si se solicita expresamente y existe método fundamentado.
+- El usuario solo pasa una oferta para analizarla: entregar explicación y salario en la misma respuesta, con salario antes del encaje y sin expectativa salarial no solicitada, sin pedir confirmación para investigar ni convertir la tarea en búsqueda general o preparación de CV.
