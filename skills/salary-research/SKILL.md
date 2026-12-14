@@ -1,6 +1,6 @@
 ---
 name: salary-research
-description: Investiga remuneraciones reales de ofertas y empresas, priorizando bandas publicadas y salarios reportados en Glassdoor; excluye estimaciones y distingue evidencia directa de referencias comparables.
+description: '«Busca salarios», «¿cuánto debería pedir?»: investigar remuneraciones reales y expectativas solo solicitadas.'
 ---
 
 # Objetivo
@@ -67,7 +67,7 @@ Si existe registro de la vacante en tracking/applications.md, añadir o actualiz
 - JobLeads muestra una banda estimada: excluir.
 - Glassdoor muestra solo estimated total pay: excluir como sueldo reportado; buscar datos reales.
 - Glassdoor muestra salarios reportados de managers en Barcelona pero no del puesto objetivo: presentar como referencias internas, no como banda exacta.
-- Vacante indica banda para EE. UU. y permite remoto europeo: conservar dato original; extrapolar solo si hay comparables reales y método explícito; nunca afirmar banda española confirmada.
+- Vacante indica banda para EE. UU. y permite remoto europeo: conservar dato original; extrapolar solo por petición expresa, con comparables reales y método explícito; nunca afirmar banda española confirmada.
 - Fuente A dice USD/mes y formulario dice EUR/mes: conservar discrepancia, no convertir automáticamente.
 - No hay evidencia válida: responder no encontrado; la oferta sigue siendo elegible para búsqueda.
 - Análisis ordinario: no incluir expectativa salarial, aunque haya referencias internas.
