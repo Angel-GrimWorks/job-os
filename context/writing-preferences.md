@@ -11,7 +11,7 @@
 - Redactar en el idioma de la oferta/formulario salvo indicación distinta. Inglés natural y claro; español cercano y profesional. Mantener el nombre Àngel Miguel Guerrero.
 
 ## Flujo de trabajo y control del usuario
-1. Leer oferta y background; localizar CV y cartas recientes relevantes en Drive. Priorizar recencia y relevancia conjuntamente, no elegir siempre el CV maestro ni el último por fecha.
+1. Leer oferta y background; localizar CV y cartas recientes relevantes en Drive. Priorizar relevancia, calidad de elaboración y validación, con recencia como criterio adicional. Consultar el registro vivo de referencias CV y no elegir siempre el CV maestro ni el último por fecha.
 2. Identificar qué versión sirve como base y por qué. Respetar estructura y estilo del documento existente; no rehacer por sistema lo que funciona.
 3. Proponer cambios y texto completo en el chat antes de editar Drive. El usuario quiere poder leer, discutir y corregir primero. No modificar documentos hasta recibir aprobación expresa; conservar el original salvo petición concreta.
 4. Si pide retocar una frase o sección, respetar el resto; devolver la sección completa cuando sea necesario para comprobar coherencia. No convertir una revisión localizada en una reescritura indiscriminada.
@@ -54,4 +54,18 @@ Carpeta [Candidaturas](https://drive.google.com/drive/folders/1oDWXBOVMTK2w2XikQ
 - Carta español, producto e IA: [Nextail, 24 nov, editada 1 dic](https://docs.google.com/document/d/1DFQJ-_xi_gra46k1qLtu2X98u5ydVZfN1ajrNBLeMQ4/edit).
 - Carta español, operaciones y ambición: [Ucademy, 23 nov](https://docs.google.com/document/d/12ru5PnFRuQ4_NPQN_5WwUDYaxrRcSHeiHwBVlgTb1ao/edit).
 
-Los ejemplos son referencias de estilo y posicionamiento, no autoridad para resolver hechos contradictorios ni prueba de envío. La revisión inicial priorizó documentos modernos, no todos los históricos. Actualizar con aprobación del usuario cuando aparezcan preferencias persistentes; las futuras skills de CV, cartas y formularios detallarán cómo ejecutar estas reglas.
+Los ejemplos son referencias de estilo y posicionamiento, no autoridad para resolver hechos contradictorios ni prueba de envío. La revisión inicial priorizó documentos modernos, no todos los históricos.
+
+### Registro vivo de referencias CV
+Fuente única de prioridad de bases: este apartado, mantenido por cv-tailoring. El usuario autoriza expresamente su actualización durante las sesiones cuando se detecten versiones mejor trabajadas o validadas. No se requiere aprobación separada para registrar hechos de elaboración ni priorizar según criterios ya aprobados. Las reglas de estilo y procedimiento sí requieren aprobación para cambios persistentes.
+
+| Referencia | Familia | Fecha conocida | Madurez/validación | Evidencia y utilidad |
+|---|---|---|---|---|
+| Accenture (enlace arriba) | PO técnico / digital | 2026-12-09 | Por evaluar | Referencia reciente identificada; no prueba de aprobación o revisión profunda |
+| Labhouse Product Data Analyst (enlace arriba) | Product analytics | 2026-11-27 | Por evaluar | Referencia especializada; revisar documento y respuestas |
+| BetterMe (enlace arriba) | Growth | 2026-11-24 | Por evaluar | Referencia relevante para growth B2C; no confundir aprobación de carta con CV |
+| Ruby Labs (referencia arriba) | Growth | 2026-11-26 | Por evaluar | Referencia candidata; comprobar identidad y contenido en Drive |
+
+Estas entradas iniciales no constituyen una clasificación de calidad histórica. Al finalizar una adaptación sustancial, añadir o actualizar fila con enlace/ID comprobado, familia(s), fecha, base utilizada si conocida, madurez (rápida, sustancial, profunda validada, desconocida), validación (borrador, aceptada, comprobada, desconocida), mejoras concretas y evidencia de la sesión. Registrar solo lo conocido; no inventar horas o número de revisiones. Marcar referencias candidatas cuando no hay aprobación, conservar anteriores si son útiles. Una referencia profunda validada gana prioridad frente a una rápida de relevancia similar; no desplaza una base más pertinente automáticamente. Rechazo de candidatura no equivale a mala calidad del CV. No duplicar entradas por cada revisión menor del mismo documento; actualizar su registro preservando cambios materiales. Revisar enlaces reales antes de reutilizar.
+
+Las preferencias persistentes de estilo se actualizan con aprobación del usuario; Skill Architect propone cambios si detecta patrones. Las actualizaciones del registro vivo de referencias no cambian estas reglas.
