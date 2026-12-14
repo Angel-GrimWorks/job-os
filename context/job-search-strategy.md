@@ -5,7 +5,7 @@
 ## Objetivo y horizonte
 La aspiración profesional principal es trabajar en producto digital y crecer como Product Manager, llegando a liderar productos de mayor escala. No es imprescindible que el siguiente empleo tenga ese título ni que sea una continuación directa del rol de CEO.
 La prioridad inmediata es conseguir empleo remunerado, estabilidad económica y entrar en la rueda profesional: integrarse en un equipo, aprender de otros profesionales, adquirir experiencia especializada y construir una trayectoria que complemente la etapa emprendedora.
-Aceptar un puesto junior, associate, entry-level o specialist es una decisión positiva y deliberada, no un plan B. También interesan puestos generalistas en los que la experiencia como fundador sea directamente relevante (Founder’s Associate, Chief of Staff, estrategia, operaciones). No reducir toda la búsqueda a producto ni exigir que cada oportunidad sea un puente garantizado a PM. Valorar el trabajo en sí, el aprendizaje, el equipo y las posibilidades de crecimiento. Mantener opciones ambiciosas cuando exista encaje real sin depender de ellas.
+Aceptar un puesto junior, associate, entry-level o specialist es una decisión positiva y deliberada, no un plan B. También interesan puestos generalistas en los que la experiencia como fundador sea directamente relevante (Founder’s Associate, Chief of Staff, estrategia, operaciones). No reducir toda la búsqueda a producto ni exigir que cada oportunidad sea un puente garantizado a PM. Valorar el trabajo en sí, el aprendizaje, el equipo y las posibilidades de crecimiento. Mantener opciones ambiciosas cuando exista encaje real sin depender de ellas. También existe apertura explícita a volver a emprender como cofundador de otra startup pequeña o early-stage; considerar esta vía en paralelo sin perder de vista la necesidad inmediata de ingresos.
 
 ## Caminos hacia el objetivo
 - Directo: Junior/Associate PM, Product Owner, Product Specialist/Assistant/Coordinator. Aprender gestión de producto dentro de un equipo.
@@ -15,6 +15,7 @@ Aceptar un puesto junior, associate, entry-level o specialist es una decisión p
 - Desde estrategia y dirección: Founder’s Associate, Chief of Staff, Strategy & Operations, Business Operations, proyectos estratégicos. Aprovechar experiencia CEO, inversores, recursos y ejecución; pueden ser trayectorias valiosas por sí mismas.
 - Desde innovación, transformación digital o implementación: considerar cuando la formación y requisitos sean compatibles, y exista exposición útil a software, negocio o producto.
 - Desde Customer Success o Business Development: vía secundaria si los requisitos encajan de verdad y las funciones aportan aprendizaje relevante. No confundir trato con clientes en agencia o prospección propia con experiencia específica de CS SaaS.
+- Desde emprendimiento: incorporarse como Co-founder, Business Co-founder, Product Co-founder, Commercial Co-founder o Co-founder & Head of Product a un proyecto de terceros, especialmente cuando un fundador técnico necesita un socio con experiencia transversal de producto, negocio y growth. Considerar founding roles y venture studios cuando las condiciones y responsabilidades sean claras.
 Estas vías no constituyen una secuencia obligatoria ni promesa de movilidad interna. Evaluar oportunidades individualmente.
 
 ## Catálogo abierto de búsquedas
@@ -24,6 +25,7 @@ Los títulos son términos de descubrimiento, no filtros suficientes; buscar var
 |---|---|
 | Product Management | Junior Product Manager, Associate Product Manager, Product Manager, Product Owner, Digital Product Owner, Product Specialist, Product Assistant, Product Coordinator, Product Executive |
 | Founder / CEO Office | Founder’s Associate, CEO Associate, Founder's Office Associate, Chief of Staff (especialmente early-stage) |
+| Co-founder / Founding roles | Co-founder, Business Co-founder, Product Co-founder, Commercial Co-founder, Co-founder & CEO, Co-founder & Head of Product, Founding Product Manager, Founding Product Lead |
 | Strategy & Operations | Strategy Analyst, Strategy Associate, Strategy & Operations Associate, Business Operations Associate, Operations Analyst/Specialist, Strategic Projects Associate, Business Operations Manager |
 | Product Operations | Product Operations Analyst, Associate, Specialist, Manager |
 | Product Analytics | Junior Product Analyst, Associate Product Analyst, Product Analyst, Product Data Analyst |
@@ -36,7 +38,7 @@ Los títulos son términos de descubrimiento, no filtros suficientes; buscar var
 | Customer / Commercial | Customer Success Associate/Specialist/Manager, Business Development Associate/Specialist |
 | Digital Transformation | Digital Transformation Analyst, Implementation Specialist, Associate Consultant |
 
-Las cinco primeras familias son prioritarias; Growth, Product Marketing y Market Intelligence también tienen prioridad alta. El resto amplía cobertura sin desplazar las anteriores. Mantener apertura a denominaciones no previstas y nuevos caminos respaldados por el background. No convertir una oferta concreta en una preferencia general.
+Product Management, Founder / CEO Office, Strategy & Operations, Product Operations y Product Analytics son prioritarias; Growth, Business & Digital Analytics, Product Marketing y Market Intelligence también tienen prioridad alta. Co-founder / Founding roles es una vía paralela expresamente aceptada; su prioridad relativa depende de las condiciones y el encaje. El resto amplía cobertura sin desplazar las anteriores. Mantener apertura a denominaciones no previstas y nuevos caminos respaldados por el background. No convertir una oferta concreta en una preferencia general.
 
 ## Seniority y remuneración
 - Priorizar posiciones de 0–3 años (especialmente 0–2), sin excluir las de 3–5 cuando requisitos flexibles/equivalentes y funciones permitan un encaje defendible. Revisar seniority real, no título.
@@ -44,6 +46,28 @@ Las cinco primeras familias son prioritarias; Growth, Product Marketing y Market
 - 28.000–30.000 EUR brutos anuales son aceptables para entrar en la rueda, con flexibilidad; 30–45k atractivo; >45k ambicioso. No son salarios de mercado ni un mínimo contractual inflexible. No descartar por falta de salario anunciado. Distinguir asalariado de contractor, bruto anual/mensual, variable y equity.
 - Buscar volumen de candidaturas accesibles sin abandonar buenas oportunidades ambiciosas. Como guía ajustable, se propuso 45% conservadoras, 40% realistas y 15% ambiciosas; no es cuota obligatoria ni probabilidad de contratación.
 - Empleo remunerado o contractor compatible; excluir internships/prácticas aunque no requieran convenio. No excluir todos los puestos graduate por nombre: comprobar elegibilidad; el programa graduate de Puig no es viable para el usuario.
+
+## Oportunidades de cofundador
+Buscar startups pequeñas y equipos en formación que busquen un socio complementario para producto, negocio, estrategia, operaciones, growth o comercialización. No limitar la búsqueda a vacantes tradicionales. Distinguir cofundador real, founding employee, programa de venture building y simple empleo con título de fundador. Verificar madurez del proyecto, equipo, responsabilidades, dedicación, financiación/runway si se publica, remuneración y equity si constan, ubicación y proceso de contacto. No asumir salario por la existencia de equity o financiación. Debido a la prioridad económica inmediata, presentar oportunidades sin sueldo confirmado o solo equity separadamente como exploratorias, no como sustitutos de empleo remunerado; el usuario decidirá caso por caso. No descartar automáticamente por falta de salario anunciado ni comprometer participación, inversión o dedicación sin autorización.
+
+## Barreras de entrada y transición profesional
+El principal reto es transformar experiencia práctica generalista como fundador en una trayectoria reconocida por empresas que seleccionan por especialización, titulaciones y puestos anteriores. El candidato ha ejercido funciones de varias disciplinas sin necesariamente haber ocupado sus títulos formales ni tener la formación técnica específica. Tiene formación formal en Marketing/Digital Business y experiencia corporativa en medios y reporting; no carece de formación o experiencia profesional en general. No confundir falta de credencial especializada con incapacidad para realizar funciones, ni presentar experiencia práctica como credencial equivalente cuando el anuncio no lo admite.
+
+| Área | Experiencia transferible | Posible barrera curricular |
+|---|---|---|
+| Product Management | Ownership de apps, discovery, roadmap, delivery | Experiencia formal como PM en equipos estructurados |
+| Product Analytics / Data | Dashboards, eventos, funnels, cohortes, KPIs, reporting en Puig | SQL avanzado, estadística, Python, titulación cuantitativa, experiencia previa formal de Data Analyst |
+| Strategy | CEO, fundraising, decisiones de negocio | Trayectoria previa en consultoría o finanzas especializada |
+| Operations | Recursos, proveedores, automatización, ejecución | Experiencia de operaciones corporativas a escala |
+| Growth | Adquisición, experimentación y suscripciones | Experimentación rigurosa a gran escala o especialización exigida |
+| Product Owner / tecnología | Requisitos, QA, IA coding, colaboración con CTO | Formación informática, ingeniería profesional, experiencia Agile/certificaciones específicas |
+| Founder’s Associate / Co-founder | Experiencia directa como fundador y CEO | Condiciones económicas, encaje sectorial o capacidades complementarias específicas |
+
+Evaluar por separado:
+- Encaje funcional: funciones ya realizadas y evidencia concreta.
+- Encaje curricular: cumplimiento de requisitos formales y obligatorios, incluida especialización previa.
+- Encaje potencial: brechas aprendibles y capacidades transferibles, sin tratar potencial como cumplimiento.
+Priorizar ofertas con requisitos amplios, experiencia equivalente, valoración del emprendimiento, perfiles generalistas, aprendizaje en equipo o casos prácticos cuando sea compatible con los requisitos. Una oferta junior no es automáticamente accesible; un puesto sin título junior puede serlo. No descartar solo por carecer del título exacto cuando las funciones y requisitos admiten otra trayectoria. No recomendar como encaje confirmado si existe un requisito obligatorio no cumplido; mostrar incertidumbre relevante y distinguir oportunidades exploratorias si procede. La evaluación deberá incorporarse a la futura skill job-search. Consultar el background en lugar de duplicar hechos o asumir nuevas habilidades.
 
 ## Ubicación, empresa y sectores
 Barcelona y alrededores, presencial/híbrido; remoto europeo únicamente si permite trabajar residiendo en España. No equiparar Remote Europe/EMEA con elegibilidad confirmada. No asumir mudanza.
@@ -71,4 +95,4 @@ Referencias de tipo de oportunidad, no confirmación de vigencia ni lista de sol
 El estado de cada oferta debe mantenerse en tracking/applications.md, no en esta estrategia. Estos ejemplos preservan el aprendizaje y no sustituyen el tracker.
 
 ## Separación de estrategia y ejecución
-Este archivo define qué buscamos y para qué. La skill job-search definirá cómo: portales y fuentes por familia (incluidos canales de startups/Founder’s Office y estrategia), consultas, verificación, cobertura, deduplicación, formato de entrega y registro de búsquedas. El repertorio de fuentes debe evolucionar con resultados reales, sin fijarlo aquí. La skill salary-research detallará metodología de salarios. El background-manager enriquece experiencia; skill-architect propone mejoras de procedimiento. Cambios de objetivos/filtros persistentes requieren aprobación del usuario.
+Este archivo define qué buscamos y para qué. La skill job-search definirá cómo: portales y fuentes por familia (incluidos canales de startups/Founder’s Office, cofounder matching, venture studios y estrategia), consultas, verificación, cobertura, deduplicación, formato de entrega y registro de búsquedas. El repertorio de fuentes debe evolucionar con resultados reales, sin fijarlo aquí. La skill salary-research detallará metodología de salarios. El background-manager enriquece experiencia; skill-architect propone mejoras de procedimiento. Cambios de objetivos/filtros persistentes requieren aprobación del usuario.
