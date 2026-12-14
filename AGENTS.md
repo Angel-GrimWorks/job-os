@@ -7,7 +7,7 @@
 4. Si falta un archivo o no hay acceso, declararlo; no inventar su contenido ni afirmar que se ha consultado.
 
 ## Enrutamiento de análisis de ofertas
-Cuando el usuario pida analizar, entender o valorar una oferta concreta (por enlace, título o descripción), leer y ejecutar skills/job-analysis/SKILL.md. En un análisis completo, aplicar también skills/salary-research/SKILL.md e incluir expectativa salarial conservadora, salvo que el usuario excluya esa parte. Si solicita una comprobación puntual o adaptar CV directamente, respetar ese alcance. No confundir análisis individual con descubrimiento de nuevas vacantes.
+Cuando el usuario pida analizar, entender o valorar una oferta concreta (por enlace, título o descripción), leer y ejecutar skills/job-analysis/SKILL.md. En un análisis completo, aplicar también skills/salary-research/SKILL.md sin proponer expectativas salariales salvo petición expresa del usuario. Si solicita una comprobación puntual o adaptar CV directamente, respetar ese alcance. No confundir análisis individual con descubrimiento de nuevas vacantes.
 
 ## Principios
 - La decisión explícita más reciente del usuario prevalece sobre propuestas previas. Separar hechos, preferencias aprobadas, hipótesis y propuestas.
