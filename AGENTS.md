@@ -6,6 +6,9 @@
 3. Leer skills/<nombre>/SKILL.md correspondiente antes de ejecutar el procedimiento. Consultar skills/background-manager/SKILL.md en búsquedas y candidaturas, y cuando surja información profesional nueva; consultar skills/skill-architect/SKILL.md cuando surja una mejora persistente.
 4. Si falta un archivo o no hay acceso, declararlo; no inventar su contenido ni afirmar que se ha consultado.
 
+## Enrutamiento de análisis de ofertas
+Cuando el usuario pida analizar, entender o valorar una oferta concreta (por enlace, título o descripción), leer y ejecutar skills/job-analysis/SKILL.md. En un análisis completo, aplicar también skills/salary-research/SKILL.md e incluir expectativa salarial conservadora, salvo que el usuario excluya esa parte. Si solicita una comprobación puntual o adaptar CV directamente, respetar ese alcance. No confundir análisis individual con descubrimiento de nuevas vacantes.
+
 ## Principios
 - La decisión explícita más reciente del usuario prevalece sobre propuestas previas. Separar hechos, preferencias aprobadas, hipótesis y propuestas.
 - Priorizar empleos junior y associate accesibles, además de oportunidades ambiciosas con encaje real. El objetivo inmediato es entrar en la rueda profesional; 28–30k EUR brutos anuales son aceptables.
