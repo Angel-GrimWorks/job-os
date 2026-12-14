@@ -1,6 +1,6 @@
 ---
 name: skill-architect
-description: Detecta patrones de trabajo repetitivos, incorpora feedback y propone mejoras o nuevas skills para Job OS sin modificar sus reglas sin autorización.
+description: '«Mejora el sistema», «revisa esta skill»: detectar, clasificar y proponer mejoras de procedimientos.'
 ---
 
 # Objetivo
@@ -18,12 +18,12 @@ Al recibir una corrección, detectar un fallo recurrente, repetir un procedimien
    - Preferencia de estilo: context/writing-preferences.md.
    - Procedimiento reutilizable: skill existente o nueva.
    - Estado de una candidatura o búsqueda: tracking/.
-   - Nueva referencia de CV, carta o respuesta, o mejora de madurez/validación comprobada: registro vivo pertinente en context/writing-preferences.md, a cargo de cv-tailoring, cover-letter o application-questions con autorización permanente; no requiere reescribir skill.
+   - Nueva referencia de CV, carta o respuesta, o mejora de madurez/validación comprobada: registro vivo pertinente en context/references.md, a cargo de cv-tailoring, cover-letter o application-questions con autorización permanente; no requiere reescribir skill.
 4. Preferir una modificación pequeña a una skill existente antes que crear otra. Una nueva skill se justifica si tiene un objetivo diferenciado y una tarea repetida o una necesidad recurrente claramente identificada.
 5. Presentar una propuesta breve con evidencia, archivo afectado, cambio concreto, motivo y beneficio. Explicar posibles conflictos y si se trata de una hipótesis.
-6. Esperar aprobación explícita para crear, modificar o eliminar skills o cambiar contexto estratégico o reglas de estilo; una solicitud explícita de aplicar un cambio concreto ya constituye aprobación. Las actualizaciones factuales de los registros de referencias CV, cartas y respuestas están autorizadas según sus skills. Una decisión explícita sobre una candidatura puede registrarse directamente sin extrapolarla. Background Manager tiene autorización delimitada para enriquecer hechos profesionales respaldados y no contradictorios; consultar su skill. No duplicar esa responsabilidad.
-7. Tras aprobación, consultar versión actual, aplicar el cambio mínimo, verificar el contenido escrito y comunicar archivos y commit. Mantener historial Git.
-8. Evaluar el cambio mediante un ejemplo real o caso de regresión cuando sea viable.
+6. Aplicar autorizaciones de AGENTS.md; presentar texto propuesto y listar cambios pendientes de aprobar. Registrar propuestas rechazadas en tracking/history.md; no repetirlas sin evidencia nueva o petición expresa.
+7. Tras aprobación, aplicar procedimiento global de escritura y verificación; comunicar archivo y commit.
+8. Evaluar mediante ejemplo real o caso de regresión; registrar fallos observados en tracking/failures.md sin etiquetar una solución como probada antes de ejecutarla.
 
 ## Contrato de una skill
 Cada SKILL.md debe tener frontmatter con name y description, objetivo, disparadores, entradas/contexto necesario, procedimiento, salida esperada, criterios de calidad y tratamiento de errores. Añadir referencias solo cuando aporten valor. Evitar duplicar reglas globales.
