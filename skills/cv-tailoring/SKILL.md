@@ -1,13 +1,13 @@
 ---
 name: cv-tailoring
-description: Adapta el CV de Àngel a una vacante usando como base candidaturas recientes y relevantes de Drive, preservando hechos, estructura y control del usuario.
+description: '«Adapta mi CV», «revisa mi currículum»: seleccionar y adaptar referencias relevantes y verificadas.'
 ---
 
 # Objetivo
 Preparar un CV específico, natural, preciso y competitivo sin reconstruir innecesariamente el documento ni inventar experiencia. Aprovechar la amplitud del background para enfatizar el perfil apropiado y reducir barreras curriculares cuando exista evidencia legítima.
 
 ## Activación y entradas
-Al pedir adaptar, revisar, seleccionar una base o preparar un CV para una oferta. Leer AGENTS.md, context/professional-background.md completo, context/job-search-strategy.md, context/writing-preferences.md, tracking/applications.md y background-manager. Abrir la descripción exacta de la oferta (o usar íntegramente el texto proporcionado), identificar idioma, formato y requisitos. Si falta acceso, trabajar con lo disponible e indicar qué falta; no inventar requisitos.
+Al pedir adaptar, revisar, seleccionar una base o preparar un CV para una oferta. Leer AGENTS.md, context/professional-background.md completo, context/job-search-strategy.md, context/writing-preferences.md, context/references.md, tracking/applications.md y background-manager. Abrir la descripción exacta de la oferta (o usar íntegramente el texto proporcionado), identificar idioma, formato y requisitos. Si falta acceso, trabajar con lo disponible e indicar qué falta; no inventar requisitos.
 
 ## 1. Entender el puesto
 - Identificar responsabilidades centrales, resultados esperados, seniority, must-have y nice-to-have. Comparar encaje funcional, curricular y potencial con el background; no repetir una investigación completa de job-search si ya está disponible y vigente.
@@ -17,19 +17,19 @@ Al pedir adaptar, revisar, seleccionar una base o preparar un CV para una oferta
 ## 2. Elegir la mejor base en Drive
 Consultar la carpeta Candidaturas: https://drive.google.com/drive/folders/1oDWXBOVMTK2w2XikQFEJEaHFb8K6NJo- y, cuando convenga, CV maestro: https://drive.google.com/drive/folders/1157OwjbuOXx49wxmFTEnpY5CebxZ4ygT.
 - Buscar documentos existentes por familia y similitud de responsabilidades; ordenar por fecha de modificación y relevancia. Abrir el contenido real de los candidatos más adecuados (normalmente 2–3 si existen); no elegir solo por nombre. Preferir editable y versiones aprobadas, distinguir estado de envío desconocido.
-- Priorizar CV por relevancia para la oferta y calidad de elaboración comprobada, utilizando recencia como criterio adicional. Leer el registro vivo de referencias CV de context/writing-preferences.md antes de elegir. Un CV cuidadosamente trabajado, revisado y validado puede tener más prioridad que uno posterior adaptado rápidamente. Aprovechar documentos anteriores para recuperar experiencia omitida; no asumir que el más reciente es mejor.
-- Ejemplos iniciales (actualizables): Accenture para PO técnico, Trading 212 para product builder, Labhouse para PM/analytics, Aristocrat para product analyst, BetterMe/Ruby Labs para growth, OneTalent para loyalty/SaaS, Nextail/Ucademy para delivery/operations, Mango para business analytics, Omnicom para medios. Consultar referencias actuales de writing-preferences y Drive; no tratar estos ejemplos como reglas de selección fijas.
+- Priorizar CV por relevancia para la oferta y calidad de elaboración comprobada, utilizando recencia como criterio adicional. Leer el registro vivo de referencias CV de context/references.md antes de elegir. Un CV cuidadosamente trabajado, revisado y validado puede tener más prioridad que uno posterior adaptado rápidamente. Aprovechar documentos anteriores para recuperar experiencia omitida; no asumir que el más reciente es mejor.
+- Ejemplos iniciales (actualizables): Accenture para PO técnico, Trading 212 para product builder, Labhouse para PM/analytics, Aristocrat para product analyst, BetterMe/Ruby Labs para growth, OneTalent para loyalty/SaaS, Nextail/Ucademy para delivery/operations, Mango para business analytics, Omnicom para medios. Consultar referencias actuales de context/references.md y Drive; no tratar estos ejemplos como reglas de selección fijas.
 - Indicar al usuario qué CV usarías de base, con enlace y razón breve. Reutilizar texto ya curado cuando siga encajando, no empezar de cero ni copiar frases específicas de otra empresa.
 
 ## 2b. Selección dinámica y detección de mejores referencias
-No mantener una lista estática de CV favoritos dentro de la skill. Los ejemplos iniciales son pistas; el registro vivo de referencias en writing-preferences.md y los archivos reales de Drive tienen prioridad.
+No mantener una lista estática de CV favoritos dentro de la skill. Los ejemplos iniciales son pistas; el registro vivo de referencias en context/references.md y los archivos reales de Drive tienen prioridad.
 - Relevancia: familia, responsabilidades, producto/sector y nivel de la vacante. Un CV excelente pero de otra especialidad no desplaza automáticamente uno más pertinente.
 - Madurez: distinguir adaptación rápida, elaboración sustancial, revisión profunda validada y estado desconocido. Valorar revisiones de contenido que mejoran claridad, precisión, posicionamiento, selección de evidencia o diseño; no contar cambios cosméticos, número de mensajes o tiempo transcurrido como prueba suficiente.
 - Validación: aprobación expresa, texto final aceptado, documento final comprobado, evidencia de hechos y ausencia de errores. Envío o avance en selección son señales adicionales de contexto, no prueba causal de calidad; rechazo no degrada por sí solo un CV.
 - Recencia: valorar cambios materiales y hechos vigentes, no únicamente fecha de modificación. A igualdad de relevancia, favorecer la versión más madura y validada; a igualdad de madurez, preferir la más actual. No usar puntuaciones numéricas arbitrarias ni inventar esfuerzo histórico.
 - En cada sesión de CV, detectar si se ha trabajado una nueva versión con cambios sustanciales, feedback del usuario, comparación de alternativas o aprobación. Comparar resultado final con la base y referencias pertinentes; identificar mejoras concretas reutilizables y separar mejoras específicas de la oferta.
 - Si se detecta un documento externo nuevo o modificado en Drive, abrirlo antes de recomendarlo y registrar como candidato provisional si su elaboración o validación se desconoce. No afirmar haber visto conversaciones de otros chats ni inferir aprobación por timestamp.
-- Si hay una nueva referencia mejor trabajada, actualizar al cierre el registro vivo (ID/enlace, fecha, familia, madurez, validación, mejoras y evidencia). Autorización permanente del usuario para este mantenimiento factual y para priorizar referencias mediante los criterios aprobados; no pedir confirmación por cada actualización de inventario. No promover borradores como referencias preferentes sin validación. Mantener las anteriores si aportan valor diferencial.
+- Si hay una nueva referencia mejor trabajada, actualizar al cierre el registro vivo (ID/enlace, fecha, familia, madurez, validación, mejoras y evidencia). Autorización permanente del usuario para este mantenimiento factual y para priorizar referencias mediante los criterios aprobados; no pedir confirmación por cada actualización de inventario. La marca explícita «final ✅» es señal fuerte de validación de esa versión, no prueba de envío. No promover borradores como referencias preferentes sin validación. Mantener las anteriores si aportan valor diferencial.
 - Invocar Skill Architect al detectar feedback reutilizable, fallo recurrente o mejora de procedimiento. Distinguir actualización de referencias (autorizada) de modificación de reglas de skill, estilo o estrategia (requiere aprobación explícita; una instrucción expresa de actualizar ya constituye aprobación). Una mejora de fondo se deriva a Background Manager. No crear otra skill de update ni autorreescribir reglas sin control.
 
 ## 3. Diseñar cambios mínimos de alto impacto
@@ -42,6 +42,9 @@ Mapear los requisitos centrales a hechos/experiencias concretos y seleccionar qu
 - Métricas: comprobar definición, periodo, alcance y atribución; no elegir mayor cifra en caso de discrepancia. Evitar cuantificar impacto causal no demostrado. Si SQL/PostHog u otras habilidades controvertidas son decisivas, conservar formulación respaldada o pedir aclaración, no inflar nivel.
 - Ajustar palabras clave honestamente para que funciones equivalentes sean reconocibles. No keyword stuffing, texto invisible ni afirmaciones para superar filtros ATS.
 - Mantener el diseño, secciones, tipografía y extensión del CV base por defecto; no imponer un template nuevo. Si el usuario pide una modificación localizada, no reescribir todo el documento.
+
+## Verificación factual final
+Antes de entregar texto para copiar o editar Drive, hacer una pasada separada: contrastar cada afirmación profesional, cifra, periodo, título, herramienta y atribución con background y fuentes originales o aclaración expresa. Comprobar nombres de empresa y requisitos. Registrar hechos nuevos respaldados vía Background Manager; si hay contradicción, omitir o marcar el dato en notas, sin presentarlo como hecho. No confundir aprobación del wording con prueba de un dato. Repetir tras cambios materiales. Aplicar AGENTS.md para escrituras y cierre.
 
 ## 4. Presentación y aprobación
 Primero en el chat, nunca modificar Drive por iniciativa propia. Entregar base elegida, breve justificación, cambios concretos y texto final de secciones afectadas listo para revisar. Si se pide CV completo, mostrarlo íntegro. Para una tanda de candidaturas de menor prioridad, minimizar cambios y dar una versión utilizable sin sobreanalizar; mantener verificación factual. Para puestos prioritarios, profundizar según interés del usuario.
