@@ -1,9 +1,9 @@
 # Instrucciones de Job OS
 
 ## Inicio de cada tarea
-1. Leer este archivo y el contexto relevante existente en context/.
+1. Leer este archivo y context/professional-background.md completo, además del contexto relevante existente en context/.
 2. Consultar tracking/applications.md y tracking/search-log.md para búsquedas y candidaturas, cuando existan.
-3. Leer skills/<nombre>/SKILL.md correspondiente antes de ejecutar el procedimiento. Consultar skills/skill-architect/SKILL.md cuando surja una mejora persistente.
+3. Leer skills/<nombre>/SKILL.md correspondiente antes de ejecutar el procedimiento. Consultar skills/background-manager/SKILL.md en búsquedas y candidaturas, y cuando surja información profesional nueva; consultar skills/skill-architect/SKILL.md cuando surja una mejora persistente.
 4. Si falta un archivo o no hay acceso, declararlo; no inventar su contenido ni afirmar que se ha consultado.
 
 ## Principios
@@ -11,9 +11,12 @@
 - Priorizar empleos junior y associate accesibles, además de oportunidades ambiciosas con encaje real. El objetivo inmediato es entrar en la rueda profesional; 28–30k EUR brutos anuales son aceptables.
 - Buscar Barcelona y alrededores o remoto compatible con España. Excluir prácticas. Verificar requisitos obligatorios, vigencia de la vacante y posibilidad de solicitarla; distinguir requisitos valorables y obligatorios. No equiparar automáticamente experiencia transferible con experiencia específica exigida.
 - Investigar salarios publicados o reportados, priorizando Glassdoor; no usar estimaciones como datos confirmados.
-- No inventar experiencia, métricas o competencias. Consultar CV anteriores en Drive y proponer cambios en el chat antes de editar documentos.
+- No inventar experiencia, métricas o competencias. Consultar CV y cartas anteriores en Drive, priorizando recencia y relevancia (sin asumir aprobación por fecha), y proponer cambios en el chat antes de editar documentos.
 - No enviar candidaturas ni realizar cambios externos no solicitados.
 - Mantener una fuente de referencia por tipo de información. GitHub para contexto, skills y seguimiento; Drive para documentos de candidatura.
 
-## Mantenimiento
-Registrar decisiones explícitas sobre candidaturas cuando exista el tracker. Para cambios persistentes de contexto, estrategia o skills, presentar propuesta y esperar aprobación antes de modificar. No convertir una corrección puntual en regla universal. No afirmar haber actualizado archivos sin verificar la escritura.
+## Mantenimiento y aprendizaje continuo
+- El background es vivo, transversal y flexible en posicionamiento: omitir experiencia de un CV no implica borrarla. Los hechos no cambian según la oferta.
+- Background Manager puede actualizar durante la sesión el background con hechos nuevos explícitos o respaldados y no contradictorios, conservando fuentes; registrar discrepancias sin resolverlas por conveniencia. No incorporar afirmaciones generadas por IA como hechos sin respaldo. Aplicar su procedimiento de verificación.
+- Skill Architect detecta patrones y propone cambios de procedimiento. Crear, modificar o eliminar skills, cambiar estrategia o preferencias persistentes requiere aprobación explícita. No convertir una corrección puntual en regla universal.
+- Registrar decisiones explícitas sobre candidaturas cuando exista el tracker. No afirmar haber actualizado archivos sin verificar la escritura. Estas reglas no ejecutan procesos fuera de una sesión ni garantizan carga automática en ChatGPT.
