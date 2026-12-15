@@ -24,6 +24,8 @@ Fuente única de prioridad de bases: este apartado, mantenido por cv-tailoring. 
 | BetterMe (enlace arriba) | Growth | 2026-11-24 | Por evaluar | Referencia relevante para growth B2C; no confundir aprobación de carta con CV |
 | Ruby Labs (referencia arriba) | Growth | 2026-11-26 | Por evaluar | Referencia candidata; comprobar identidad y contenido en Drive |
 
+| [Nacar Junior Product Manager](https://docs.google.com/document/d/1w5GHgIeD0sZBaLdjo0Cfl3ADu0ytJOZi1JcmUtMzxtU/edit) | Product management / founder-builder / IA aplicada | 2026-12-15 | Profunda, aprobada durante preparación | Base Trading 212; narrativa de evolución Puig–Fiber–Drop It–The Usual, ownership, prototipado y desarrollo, operaciones con IA, SaaS B2B. Candidatura enviada confirmada; adjunto exacto no verificado. Referencia preferente cuando el puesto valore producto generalista y capacidad de construir. |
+
 Estas entradas iniciales no constituyen una clasificación de calidad histórica. Al finalizar una adaptación sustancial, añadir o actualizar fila con enlace/ID comprobado, familia(s), fecha, base utilizada si conocida, madurez (rápida, sustancial, profunda validada, desconocida), validación (borrador, aceptada, comprobada, desconocida), mejoras concretas y evidencia de la sesión. Registrar solo lo conocido; no inventar horas o número de revisiones. Marcar referencias candidatas cuando no hay aprobación, conservar anteriores si son útiles. Una referencia profunda validada gana prioridad frente a una rápida de relevancia similar; no desplaza una base más pertinente automáticamente. Rechazo de candidatura no equivale a mala calidad del CV. No duplicar entradas por cada revisión menor del mismo documento; actualizar su registro preservando cambios materiales. Revisar enlaces reales antes de reutilizar.
 
 ### Registro vivo de referencias de cartas
@@ -35,6 +37,8 @@ Mantenido por cover-letter con autorización para actualizar referencias factual
 | Axo (enlace arriba) | EN / salud digital e IA | 2026-11-26 | Por evaluar | Conexión técnica, sectorial y personalizada |
 | Nextail (enlace arriba) | ES / IA y producto | 2026-12-01 (edición) | Por evaluar | Trayectoria y workflows |
 | Ucademy (enlace arriba) | ES / operaciones | 2026-11-23 | Por evaluar | Ownership y motivación profesional |
+
+| [Nacar Junior Product Manager](https://docs.google.com/document/d/1r7dpcXrH3PYYDdSm0t7NZ1TS6CVgsxzhN1q5yOzaEv0/edit) | EN / producto, founder-builder y motivación | 2026-12-15 | Profunda, aprobada para crear documento | Base de estilo BetterMe/Nextail; lenguaje sencillo, vocación PM, ambición, aportación y aprendizaje, IA como herramienta, The Usual conectado a pequeños negocios. Candidatura enviada confirmada; adjunto exacto no verificado. |
 
 Registrar enlace/ID comprobado o versión aceptada en chat, fecha, familia, idioma/canal, madurez, validación, mejoras y evidencia. Conservar anteriores si aportan valor diferencial; no elevar borradores a preferentes, ni degradar por rechazo. No inventar horas o aprobación.
 
