@@ -1,6 +1,6 @@
 # Writing Preferences — Àngel Miguel Guerrero
 
-Última revisión: 2026-12-14. Guía viva basada en correcciones explícitas y documentos recientes de candidatura. Distinguir preferencias confirmadas de patrones observados en ejemplos. Aplicar según puesto, idioma y canal, no como plantilla rígida.
+Última revisión: 2026-12-15. Guía viva basada en correcciones explícitas y documentos recientes de candidatura. Distinguir preferencias confirmadas de patrones observados en ejemplos. Aplicar según puesto, idioma y canal, no como plantilla rígida.
 
 ## Principios generales
 - Natural, profesional, directo y personal. Ambicioso sin grandilocuencia ni adulación. Sonar como Àngel, no como un texto corporativo genérico.
@@ -16,6 +16,12 @@
 3. Proponer cambios y texto completo en el chat antes de editar Drive. El usuario quiere poder leer, discutir y corregir primero. No modificar documentos hasta recibir aprobación expresa; conservar el original salvo petición concreta.
 4. Si pide retocar una frase o sección, respetar el resto; devolver la sección completa cuando sea necesario para comprobar coherencia. No convertir una revisión localizada en una reescritura indiscriminada.
 5. Tras aprobación y solicitud de edición, verificar el documento resultante. Background Manager recoge hechos nuevos respaldados; Skill Architect propone consolidar preferencias recurrentes, sin cambiar reglas por una corrección contextual aislada.
+
+## Narrativa profesional y posicionamiento (aprobado 15/12/2026)
+- En candidaturas de producto, presentar a Àngel como profesional de producto con mentalidad emprendedora y capacidad de construir, no como CEO que acepta un puesto junior ni como especialista en IA. La IA es una herramienta para mejorar producto y operaciones, no el centro de su identidad.
+- Contar la trayectoria como evolución: Puig (datos, procesos y coordinación global); Grim Works (visión de negocio, financiación y ownership); Fiber (paso de agencia externa a dos cofundadores que reconstruyen desde cero y lanzan en ocho semanas); Drop It (discovery, priorización, experimentación y monetización); The Usual (capacidad autónoma de construir B2B SaaS para pequeños negocios). Elegir solo las etapas relevantes para cada vacante.
+- Explicar la transición a producto como vocación y elección positiva: el cargo de CEO deriva de cofundar, pero producto es lo que más disfruta. Aportar experiencia, aprender de profesionales experimentados y afrontar retos de mayor escala; no transmitir inseguridad ni justificar excesivamente el nivel junior. Mantener ambición, curiosidad, autonomía y criterio de producto con lenguaje sencillo. Para otros perfiles, adaptar énfasis sin forzar PM.
+- Para entrevistas, preparar casos concretos: reconstrucción de Fiber, activación de Drop It, automatización de reuniones y tareas, construcción de The Usual y estandarización/reporting de Puig. Contrastar detalles y métricas con fuentes antes de utilizarlos.
 
 ## CV
 - Mantener la estructura de los CV recientes: encabezado y título profesional, PROFILE, EXPERIENCE, EDUCATION, LANGUAGES; SKILLS solo si aporta valor para el puesto y encaja en el formato.
