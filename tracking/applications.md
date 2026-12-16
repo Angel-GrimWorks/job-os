@@ -1,6 +1,6 @@
 # Opportunity Tracker — Job OS
 
-Última revisión: 2026-12-14. Este archivo contiene únicamente oportunidades no enviadas o de envío no confirmado y descartes previos. Las candidaturas enviadas, entrevistas, ofertas y rechazos posteriores se mantienen exclusivamente en [Job OS — Candidaturas](https://docs.google.com/spreadsheets/d/1i_nTL3nnC2xTu3Vb_zF1SSAm-zlPpEAngEM0bgcjyPg/edit). Consultar ambas fuentes para deduplicar. Historial previo congelado en tracking/history.md; no usarlo como estado actual. No modificar la hoja Excel original.
+Última revisión: 2026-12-16. Este archivo contiene únicamente oportunidades no enviadas o de envío no confirmado y descartes previos. Las candidaturas enviadas, entrevistas, ofertas y rechazos posteriores se mantienen exclusivamente en [Job OS — Candidaturas](https://docs.google.com/spreadsheets/d/1i_nTL3nnC2xTu3Vb_zF1SSAm-zlPpEAngEM0bgcjyPg/edit). Consultar ambas fuentes para deduplicar. Historial previo congelado en tracking/history.md; no usarlo como estado actual. No modificar la hoja Excel original.
 
 ## Material preparado — envío por confirmar
 | Empresa | Puesto | Estado |
@@ -9,22 +9,22 @@
 | Bending Spoons | Product Manager | CV y prueba documentados; envío por confirmar |
 
 ## Ofertas pendientes de solicitud — conversación de búsqueda
-No se ha verificado vigencia en esta importación. No considerar enviadas. Revisar requisitos y formulario antes de preparar candidatura.
+La revisión del 16/12/2026 distingue vigencia y acceso a solicitud; ver cada estado. No considerar enviadas. Revisar requisitos y formulario antes de preparar candidatura.
 | Empresa | Puesto | URL | Estado |
 |---|---|---|---|
-| Capchase | Product Manager | https://jobs.ashbyhq.com/capchase/1cb59f0a-5629-4784-9fdf-03b846c1978d | Interesa |
-| Skillbourg | Junior Product Analyst | https://skillbourg.com/en/jobs/junior-product-analyst-spain-skillbourg-axnyf74y1r | Interesa |
-| Factorial | Chief of Staff to the CEO | https://careers.factorial.com/job_posting/chief-of-staff-to-the-ceo-337931 | Pendiente |
-| Polara | Chief of Staff & Operations | https://join.com/companies/polaraworld/17019425-chief-of-staff-and-operations-ai-legal-tech-m-f-d | Pendiente; elegibilidad España por verificar |
-| Murphy | Product Data Analyst | https://careers.getmurphy.ai/jobs/8521768-product-data-analyst | Pendiente |
-| Murphy | Founder's Associate | https://careers.getmurphy.ai/jobs/8195469-founder-s-associate | Pendiente |
-| Murphy | Product Operations Manager | https://careers.getmurphy.ai/jobs/8147526-product-operations-manager | Pendiente |
-| Murphy | Product Manager | https://careers.getmurphy.ai/jobs/8147608-product-manager | Pendiente |
-| Murphy | Product Strategy Manager | https://careers.getmurphy.ai/jobs/8147340-product-strategy-manager | Pendiente |
-| Papaya | Business Operations Associate | https://www.welcometothejungle.com/en-GB/companies/papaya-1/jobs/d18c6203-af10-48da-99e2-838d08a9a17f | Pendiente |
-| Factorial | Strategy Analyst / Associate | https://careers.factorial.com/job_posting/strategy-analyst-associate-224656 | Pendiente |
-| Scopely | Product & Market Intelligence Analyst | https://job-boards.greenhouse.io/scopely/jobs/5507614008 | Interesa |
-| Veeva | Associate Consultant – Agentic CRM | https://jobs.lever.co/veeva/a4dfe0a4-c2ef-419e-8e31-45410743ce9d/apply | Pendiente de evaluar, no aprobada |
+| Capchase | Product Manager | https://jobs.ashbyhq.com/capchase/1cb59f0a-5629-4784-9fdf-03b846c1978d | Interesa; revisión 16/12/2026: No verificada: Ashby exige JavaScript; anuncio indexado hace 2 semanas, formulario no comprobado |
+| Skillbourg | Junior Product Analyst | https://skillbourg.com/en/jobs/junior-product-analyst-spain-skillbourg-axnyf74y1r | Interesa; revisión 16/12/2026: Anuncio accesible; formulario no visible. Banda publicada 1.900–2.400 EUR/mes brutos freelance |
+| Factorial | Chief of Staff to the CEO | https://careers.factorial.com/job_posting/chief-of-staff-to-the-ceo-337931 | Pendiente; revisión 16/12/2026: Verificada: anuncio y formulario accesibles. Banda publicada 60–90k EUR/año |
+| Polara | Chief of Staff & Operations | https://join.com/companies/polaraworld/17019425-chief-of-staff-and-operations-ai-legal-tech-m-f-d | Pendiente; elegibilidad España por verificar; revisión 16/12/2026: Anuncio accesible; enlace de solicitud llega a autenticación JOIN (sin continuar); remoto EEE, banda publicada 3.500–6.000 EUR/mes; 50 h/semana |
+| Murphy | Product Data Analyst | https://careers.getmurphy.ai/jobs/8521768-product-data-analyst | Pendiente; revisión 16/12/2026: Anuncio accesible con Apply y familia listada en sitemap oficial; formulario no comprobado |
+| Murphy | Founder's Associate | https://careers.getmurphy.ai/jobs/8195469-founder-s-associate | Pendiente; revisión 16/12/2026: Anuncio accesible con Apply y familia listada en sitemap oficial; formulario no comprobado |
+| Murphy | Product Operations Manager | https://careers.getmurphy.ai/jobs/8147526-product-operations-manager | Pendiente; revisión 16/12/2026: Anuncio accesible con Apply y familia listada en sitemap oficial; formulario no comprobado |
+| Murphy | Product Manager | https://careers.getmurphy.ai/jobs/8147608-product-manager | Pendiente; revisión 16/12/2026: Anuncio accesible con Apply y familia listada en sitemap oficial; formulario no comprobado |
+| Murphy | Product Strategy Manager | https://careers.getmurphy.ai/jobs/8147340-product-strategy-manager | Pendiente; revisión 16/12/2026: Anuncio accesible con Apply y familia listada en sitemap oficial; formulario no comprobado |
+| Papaya | Business Operations Associate | https://www.welcometothejungle.com/en-GB/companies/papaya-1/jobs/d18c6203-af10-48da-99e2-838d08a9a17f | Pendiente; revisión 16/12/2026: Anuncio accesible con enlace Apply a ATS; formulario no legible. Banda publicada 25–30k EUR/año |
+| Factorial | Strategy Analyst / Associate | https://careers.factorial.com/job_posting/strategy-analyst-associate-224656 | Pendiente; revisión 16/12/2026: Verificada: anuncio y formulario accesibles. Banda publicada 30–60k EUR/año; formulario pregunta experiencia en consulting/IB/M&A/PE/VC, aunque anuncio admite startup |
+| Scopely | Product & Market Intelligence Analyst | https://job-boards.greenhouse.io/scopely/jobs/5507614008 | Interesa; revisión 16/12/2026: Verificada: anuncio y formulario accesibles |
+| Veeva | Associate Consultant – Agentic CRM | https://careers.veeva.com/job/a4dfe0a4-c2ef-419e-8e31-45410743ce9d/associate-consultant-agentic-crm-implementation-entry-level-barcelona-spain/ | Pendiente de evaluar, no aprobada; revisión 16/12/2026: Verificada: anuncio y formulario oficiales de Veeva accesibles; Lever no accesible. Salario inicial publicado 37k EUR/año |
 
 ## Descartadas / no recomendar de nuevo sin cambio material
 | Empresa | Puesto | Motivo / estado |
