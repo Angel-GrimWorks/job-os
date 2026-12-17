@@ -1,6 +1,6 @@
 # Writing Preferences — Àngel Miguel Guerrero
 
-Última revisión: 2026-12-15. Guía viva basada en correcciones explícitas y documentos recientes de candidatura. Distinguir preferencias confirmadas de patrones observados en ejemplos. Aplicar según puesto, idioma y canal, no como plantilla rígida.
+Última revisión: 2026-12-17. Guía viva basada en correcciones explícitas y documentos recientes de candidatura. Distinguir preferencias confirmadas de patrones observados en ejemplos. Aplicar según puesto, idioma y canal, no como plantilla rígida.
 
 ## Principios generales
 - Natural, profesional, directo y personal. Ambicioso sin grandilocuencia ni adulación. Sonar como Àngel, no como un texto corporativo genérico.
@@ -15,7 +15,7 @@
 2. Identificar qué versión sirve como base y por qué. Respetar estructura y estilo del documento existente; no rehacer por sistema lo que funciona.
 3. Proponer cambios y texto completo en el chat antes de editar Drive. El usuario quiere poder leer, discutir y corregir primero. No modificar documentos hasta recibir aprobación expresa; conservar el original salvo petición concreta.
 4. Si pide retocar una frase o sección, respetar el resto; devolver la sección completa cuando sea necesario para comprobar coherencia. No convertir una revisión localizada en una reescritura indiscriminada.
-5. Tras aprobación y solicitud de edición, verificar el documento resultante. Background Manager recoge hechos nuevos respaldados; Skill Architect propone consolidar preferencias recurrentes, sin cambiar reglas por una corrección contextual aislada.
+5. Tras aprobación y solicitud de edición, verificar el documento resultante. Para CV, entregar primero el editable y esperar el OK explícito a esa versión: nunca crear, exportar ni actualizar un PDF, ni siquiera para comprobar maquetación, antes de ese OK. Background Manager recoge hechos nuevos respaldados; Skill Architect propone consolidar preferencias recurrentes, sin cambiar reglas por una corrección contextual aislada.
 
 ## Narrativa profesional y posicionamiento (aprobado 15/12/2026)
 - En candidaturas de producto, presentar a Àngel como profesional de producto con mentalidad emprendedora y capacidad de construir, no como CEO que acepta un puesto junior ni como especialista en IA. La IA es una herramienta para mejorar producto y operaciones, no el centro de su identidad.
