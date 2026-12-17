@@ -57,6 +57,8 @@ Mantenido por application-questions con autorización equivalente. Buscar por te
 | [Nextail Product Owner](https://docs.google.com/document/d/1_AUuq59P-P3VA8rBwcAmZ4CcXLDBHunM_9LK_BioZsw/edit) | 2026-11-24; AI workflow, SQL, expectativa salarial | Candidatura rechazada; automatización marcada ready to paste, salario decided, SQL pendiente; envío exacto no confirmado | Claude + Circleback + Linear, tareas y reuniones de 60 a 15 min según texto. Comprobar ahorro y alcance con background antes de reutilizar. |
 | [Joko Product Manager Core UX](https://docs.google.com/document/d/1wYrKv2Dt1DxJ5PDDNbBJBVHOv2I7pWD1YIjPPR3E2Fg/edit) | Nov 2026; marca, fit Core UX, mejora de experiencia | Candidatura rechazada; tres respuestas guardadas, envío exacto no confirmado | Criterio UX, equilibrio necesidades/restricciones, colaboración Puig y rediseño activación Drop It. Motivación de marca exclusiva de Joko. |
 
+| [Papaya Business Operations Associate](https://docs.google.com/document/d/1AY5sg4uSCWl9vf5tQbQssT_9ltliSF5BriiLAE_7oII/edit?usp=drivesdk) | 2026-12-17; motivación startup, operaciones, customer-facing e IA | Texto preparado y guardado por petición del usuario; envío no confirmado | Conecta autonomía y experiencia emprendedora con operaciones, workflows de IA, trato con clientes y aprendizaje junto a fundadores. Referencia candidata; no trasladar motivación específica a otras empresas. |
+
 #### Índice temático para recuperar respuestas
 - Ownership e impacto de producto: Labhouse Product Lead Q1; Ruby Senior Growth/CRO, experiencia DTC.
 - Decisión con datos, activación y retención: Labhouse Product Lead Q2 y Data Analyst Q2; Joko tercera pregunta. Son versiones de una misma historia de Drop It, no tres logros independientes.
