@@ -1,6 +1,6 @@
 # Professional Background — Àngel Miguel Guerrero
 
-Última revisión: 2026-12-15. Versión inicial aprobada como documento vivo; los puntos marcados como pendientes no están confirmados. Ubicación: Barcelona, España.
+Última revisión: 2026-12-18. Versión inicial aprobada como documento vivo; los puntos marcados como pendientes no están confirmados. Ubicación: Barcelona, España.
 
 ## Propósito y uso
 Inventario transversal de experiencia, responsabilidades, conocimientos y ejemplos, no CV definitivo ni identidad profesional cerrada. Adaptar el énfasis según la oportunidad sin cambiar los hechos. Omitir información en una candidatura no elimina esa experiencia. Enriquecer progresivamente con las aclaraciones del usuario, documentos aprobados y nuevas candidaturas. No inferir una habilidad de una oferta ni confundir una frase redactada por IA con evidencia. Las fuentes recientes tienen prioridad para presentación y actualización, pero no resuelven por sí solas contradicciones.
@@ -34,7 +34,7 @@ Aplicación de fuerza para planificación, registro, seguimiento de progreso y r
 - Growth: estrategia orgánica, creación de contenido, experimentación y análisis de rendimiento. CVs indican >50M y >100M visualizaciones; cifra, periodo, plataformas y atribución pendientes. No elegir la mayor por conveniencia.
 
 ### The Usual — Founder & Product Builder (2026)
-Proyecto independiente early-stage de SaaS B2B para fidelización de pequeños negocios. Àngel lo inició como reto personal para comprobar si era capaz de construir un producto completo por su cuenta (17/12/2026). Investigación de mercado/competidores, ICP, propuesta de valor, validación con negocios de hostelería, outreach, pricing, feedback y prospección comercial.
+Proyecto personal, pequeño e individual de SaaS B2B para fidelización de pequeños negocios. Àngel lo inició como reto para comprobar si era capaz de construir un producto completo por su cuenta (17/12/2026); aclara expresamente el 18/12/2026 que era un experimento, sin pretensiones de monetizar. Investigación de mercado/competidores, ICP, propuesta de valor, validación con negocios de hostelería, outreach, exploración de pricing y feedback, entendidos como pruebas de la propuesta, no como evidencia de un negocio en explotación. No presentar el proyecto como una nueva startup comercial ni afirmar intención de monetizar.
 - Diseño y construcción mediante AI coding; lógica de negocio, modelos de datos, integraciones API, flujos, tarjetas Apple/Google Wallet, CRM, customer analytics, dashboards, segmentación, notificaciones y automatizaciones. Distinguir funcionalidad diseñada, prototipada e implementada cuando se necesite precisión; estado comercial actual pendiente. No afirmar ingresos recurrentes, tracción consolidada ni dos años de Customer Success SaaS.
 
 ## Experiencia corporativa
