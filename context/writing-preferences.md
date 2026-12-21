@@ -51,5 +51,11 @@
 - Para motivación: conectar experiencia específica y ambición con la oportunidad, sin repetir literalmente el summary o la carta.
 - Para presentaciones de un minuto: tono oral, casual y fluido; mantener una escaleta y ajustar al tiempo, sin sonar a CV leído.
 
+## Preparación de entrevistas
+- Separar el material de estudio de los discursos, respuestas y preguntas personales.
+- No convertir automáticamente los aprendizajes en argumentos de venta del candidato ni forzar similitudes con sus proyectos.
+- Priorizar curiosidad genuina, contexto y criterio propio. Evitar preguntas artificiales para impresionar al entrevistador.
+- En la revisión por bloques, respetar el contenido aprobado y las reglas de fidelidad de AGENTS.md.
+
 ## Referencias documentales
 Consultar context/references.md para seleccionar CV, cartas y respuestas y registrar mejoras respaldadas. Las reglas de estilo permanecen aquí; los originales se mantienen en Drive.
